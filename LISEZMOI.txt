@@ -1,0 +1,18 @@
+RACCOE — le mélangeur de son dans la barre des menus
+
+Installer : double-clique sur Installer.command (une seule fois, environ 1 minute).
+Utiliser  : clique sur l'icône dans la barre des menus.
+
+- Un curseur pour le volume (clique l'icône pour couper / remettre le son).
+- Clic droit sur l'icône de la barre : Quitter.
+- Un curseur pour le micro, s'il est réglable.
+- La liste des sorties : clique pour changer d'enceinte ou de casque.
+- Les changements sont instantanés pendant que tu glisses.
+
+- L'icône change selon ce qui joue (pochette, chaîne, plateforme, app).
+- Réglages (engrenage) : langue, ouverture à la connexion, mises à jour.
+  Mises à jour : colle l'adresse https d'un fichier JSON {"version":"3.3","url":"https://.../Raccoe.zip"}
+  (une « release » GitHub convient aussi), puis Rechercher > Installer.
+
+Désinstaller : double-clique sur Desinstaller.command.
+En cas d'erreur à l'installation : envoie le fichier build/erreurs.txt.
